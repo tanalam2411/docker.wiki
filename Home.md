@@ -4,3 +4,5 @@ Container's World
   - [Chroot](https://github.com/tanalam2411/docker/wiki/Chroot)
   - [Linux Namespace](https://github.com/tanalam2411/docker/wiki/Linux-Namespaces)
   - [Network Namespace](https://github.com/tanalam2411/docker/wiki/Network-Namespace)
+  - [Cgroup](https://github.com/tanalam2411/docker/wiki/Control-Groups-(cgroups))
+
