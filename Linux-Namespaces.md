@@ -32,3 +32,6 @@ Namespace vs cgroup - Namespace limits how a process can see resource and cgroup
 6. **Network Namespace** -
 * Allows each container to have its own network stack. 
 * Every single container can have its routing table, its firewall rules and its network devices. 
+
+
+![Building blocks of docker container](https://github.com/tanalam2411/docker/blob/master/wiki/essential_container_concepts/the-building-blocks-of-docker.jpg)
