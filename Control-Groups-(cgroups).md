@@ -24,3 +24,23 @@ The cpuset subsystem allows you to pin groups of processes to one CPU or to grou
 
 5. **devices** subsystem - 
 The device subsystem allows or denies access to devices by tasks in a cgroup. For example allowing read/write permission on a device for each container.
+
+6. **freezer** subsystem - 
+The freezer subsystem suspends or resumes tasks in a cgroup. The sigstop signal is sent to the whole container. 
+
+7. **memory** subsystem - 
+  - The memory subsystem sets limits on memory use by tasks in a cgroup and generates automatic reports on memory resources. 
+  - Memory is managed in blocks which is known as Pages. 
+  - A page is 4096 bytes. 1 mb(MegaByte) of memory is of 256 pages of memory.
+  - The memory cgroup allows you to keep track of how much memory being used by a group of processes down to the memory page.
+  - Each page is sorted by different group which allows you to track memory to the specific part of the disk.
+
+8. **net_cls** subsystem - 
+  - The net_cls subsystem tags network packets with a classid that allows the identification of packets origination from a particular cgroup task.
+  - Traffic control could be configured to assign different priorities to different packets that are coming from different cgoups.
+
+9. **net_prio** subsystem - 
+The net_prio subsystem provides a way to set the priority of network traffic dynamically for each network interface. 
+
+
+Checkout HugeTLB - which has updated the default page size.
