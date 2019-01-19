@@ -1,1 +1,6 @@
-1) Dapper is a tool to wrap any existing build tool in an consistent environment -  https://github.com/rancher/dapper
+Container's World
+
+- Essential Container Concepts
+  - [Chroot](https://github.com/tanalam2411/docker/wiki/Chroot)
+  - [Linux Namespace](https://github.com/tanalam2411/docker/wiki/Linux-Namespaces)
+  - [Network Namespace](https://github.com/tanalam2411/docker/wiki/Network-Namespace)
