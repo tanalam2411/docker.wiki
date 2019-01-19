@@ -7,7 +7,7 @@ Container's World
     - [Network Namespace](https://github.com/tanalam2411/docker/wiki/Network-Namespace)
     - [Cgroup](https://github.com/tanalam2411/docker/wiki/Control-Groups-(cgroups))
 
-  - Container Technology
+  - Container Technology - LXC/LXD
   
 _____________________________________________________________
 
