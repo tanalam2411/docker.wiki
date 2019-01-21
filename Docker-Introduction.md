@@ -14,3 +14,5 @@
 
   - **Sharing Images** - The Docker Hub makes it possible to share images and has been open-sourced so anyone can deploy their own private or public registry. 
   - **Tool Ecosystem** - Docker defines an API for automating and customizing of containers. Docker can be integrated with tools such as Salt, Mesos, Openstack Nova, Openstack horizon and Jenkins. 
+
+![docker-engine-components-flow.png](https://github.com/tanalam2411/docker/blob/master/wiki/essential_container_concepts/docker-engine-components-flow.png)
