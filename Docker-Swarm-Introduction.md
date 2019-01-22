@@ -23,4 +23,4 @@ They work in a Manager-Worker Architecture fashion.
 
 - **Secure by default** - Each worker node in the swarm enforces TLS mutual authentication and encryption between itself and the nodes.(Both option self signed certificates or custom certificates)  
 
--
+- **Rolling Updates** - Swarm lets you control the delay between service deployments to different sets of nodes. If something goes wrong, you can roll back to a previous state.
