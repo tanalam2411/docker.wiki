@@ -1,1 +1,1 @@
-#
+![kubernetes_architecture](https://github.com/tanalam2411/docker/blob/master/wiki/essential_container_concepts/kubernetes_architecture.jpg)
