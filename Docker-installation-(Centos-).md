@@ -41,3 +41,13 @@ Add local user to Docker group
 [tan@localhost ~]$ grep docker /etc/group
 docker:x:994:tan
 ```
+
+Test Docker
+```sh
+[tan@localhost ~]$ docker run hello-world
+Hello from Docker!
+
+[tan@localhost ~]$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      PORTS               NAMES
+93e3a6dd0d39        hello-world         "/hello"            18 seconds ago      Exited (0) 17 seconds ago                       dazzling_bassi
+```
