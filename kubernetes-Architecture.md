@@ -6,7 +6,7 @@
 
 - **Pods** - Units of deployment
 
-- **Replication Controller - Ensures availability and scalability 
+- **Replication Controller** - Ensures availability and scalability 
 
 - **Labels** - key-value pairs for identification
 
