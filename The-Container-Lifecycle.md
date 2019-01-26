@@ -56,3 +56,11 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 ```
 
 
+3) You can restart the running container if required
+```sh
+[tan@localhost run]$ docker restart lifeCycle1
+lifeCycle1
+[tan@localhost run]$ docker ps
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS               NAMES
+617c11f434dc        nginx:latest        "nginx -g 'daemon of…"   About an hour ago   Up 2 seconds        80/tcp              lifeCycle1
+```
