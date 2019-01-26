@@ -64,3 +64,11 @@ lifeCycle1
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS               NAMES
 617c11f434dc        nginx:latest        "nginx -g 'daemon of…"   About an hour ago   Up 2 seconds        80/tcp              lifeCycle1
 ```
+
+4) Stopping the container
+```sh
+[tan@localhost run]$ docker stop lifeCycle1
+lifeCycle1
+[tan@localhost run]$ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+```
