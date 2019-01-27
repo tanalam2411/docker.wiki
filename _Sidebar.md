@@ -28,3 +28,4 @@ _____________________________________________________________
   - [The Container Lifecycle](https://github.com/tanalam2411/docker/wiki/The-Container-Lifecycle)
   - [Image and Container Management](https://github.com/tanalam2411/docker/wiki/Image-and-Container-Management)
   - [Redirection - Ports and Volumes](https://github.com/tanalam2411/docker/wiki/Redirection-Ports-and-Volumes)
+  - [The Dockerfile](https://github.com/tanalam2411/docker/wiki/The-Dockerfile)
