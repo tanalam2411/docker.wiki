@@ -106,7 +106,7 @@ Now hit
 [tan@localhost www]$ elinks http://localhost:8080
 ```
 
-Noe change file index.html and browse again localhost:8080 it will show updated page without doing anything to the running container.
+Now change file index.html and browse again localhost:8080 it will show updated page without doing anything to the running container.
 ```sh
 [tan@localhost www]$ elinks http://localhost:8080
 ```
