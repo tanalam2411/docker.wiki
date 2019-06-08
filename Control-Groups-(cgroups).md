@@ -11,7 +11,7 @@ Different types of cgroup subsystems:
 ![cgroup](https://github.com/tanalam2411/docker/blob/master/wiki/essential_container_concepts/cgroup.png)
 
 1. **blkio** (BlockIO) subsystem - 
-The blkio subsystem lets you limit and measure the amount of I/Os for each group pf processes. It allows you to set throttle limits for each of the groups.
+The blkio subsystem lets you limit and measure the amount of I/Os for each group of processes. It allows you to set throttle limits for each of the groups.
 
 2. **cpu** subsystem -
 The cpu subsystem allows you to monitor CPU usage by a group of processes enabling you to set weights and keep track of usage per CPU.
