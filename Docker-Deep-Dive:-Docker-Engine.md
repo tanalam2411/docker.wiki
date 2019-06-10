@@ -67,12 +67,12 @@ Open Container Initiative(OCI): The purpose is to provide lightweight governance
 
 `shim`:
   - Implementation of daemonless Containers
-  - `conatiners` forks an instance of `runc` for each new container
+  - `conatinerd` forks an instance of `runc` for each new container
   - `runc` process exits after the container is created
   - `shim` process becomes the container parent
     - Responsible for:
-      - STDIN and STDOUT
-      - Reporting exit status toe the Docker daemon
+      - keep STDIN and STDOUT streams open (this means if daemons get restarted the container doesn't gets terminated due to closed pipes)
+      - Reporting exit status to the Docker daemon
 
 > -----------------------------------------------------------
 *Running Containers*
@@ -93,3 +93,5 @@ Creating a container:
   - Container process starts as a child process
   - `runc` exits once the container start
   - Process is complete, and container is running
+
+![docker engine](https://github.com/tanalam2411/docker/blob/master/wiki/docker_deep_dive/docker_engine_3.png)
