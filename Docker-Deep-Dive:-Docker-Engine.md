@@ -9,6 +9,7 @@ Docker Engine:
   - runc
 - The components work together to create and run containers
 
+![docker engine](https://github.com/tanalam2411/docker/blob/master/wiki/docker_deep_dive/docker_engine_1.png)
 > ---------------------------------------------
 
 *A brief history of Docker Engine*
@@ -21,10 +22,12 @@ The first release of Docker:
   - Container runtime
   - Images builds
   - etc...
-- LXC:
+- LXC (Linux container- It is LINUX specific):
   - Namespaces
   - Control groups(cgroups)
   - Linux-specific
+
+![docker engine](https://github.com/tanalam2411/docker/blob/master/wiki/docker_deep_dive/docker_engine_2.png)
 
 *Refactoring of the Docker Engine*
 
@@ -41,9 +44,9 @@ Docker became more modular:
   - Smaller more specialized tools
   - Pluggable architecture
 
-Open Container Initiative(OCI):
+Open Container Initiative(OCI): The purpose is to provide lightweight governance structure. Also provide open standards around containers formats and runtime. 
   - Image spec
-  - Container runtime sppec
+  - Container runtime spec
   - Version 1.0 release in 2017
   - Docker Inc. heavily contributed
   - Docker 1.11(2016) used the specification as much as possible
