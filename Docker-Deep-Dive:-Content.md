@@ -1,5 +1,3 @@
-Docker - Deep Dive
-
 Course Topics:
 - Introduction
   - Docker under the Hood
