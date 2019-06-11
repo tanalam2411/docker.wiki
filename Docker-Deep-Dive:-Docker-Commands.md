@@ -47,7 +47,7 @@ docker container prune
 docker container prune -f 
 ```
 
-______________________________________  ``` Important ```  ______________________________________
+____________________ ``` Important ``` ____________________
 
 - attach vs exec - https://stackoverflow.com/questions/30960686/difference-between-docker-attach-and-docker-exec
 - How to detach - https://stackoverflow.com/questions/25267372/correct-way-to-detach-from-a-container-without-stopping-it
