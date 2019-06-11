@@ -36,5 +36,8 @@ _____________________________________________________________
     - [Docker Architecture](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Architecture)
     - [Docker Engine](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Engine)
     - [Docker Images and Containers](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Images-and-Containers)
-  - Learning the Basic of Docker
+  - Learning the Basics of Docker
     - [Docker Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Commands)
+    - [Creating Containers](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Creating-Containers)
+    - [Container Ports](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Containers-Ports)
+    - [Container Commands]()
