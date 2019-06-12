@@ -39,5 +39,6 @@ _____________________________________________________________
   - Learning the Basics of Docker
     - [Docker Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Commands)
     - [Creating Containers](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Creating-Containers)
-    - [Container Ports](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Containers-Ports)
-    - [Container Commands]()
+    - [Exposing Container Ports](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Containers-Ports)
+    - [Executing Container Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Container-Commands)
+    - [Docker logging](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-logging)
