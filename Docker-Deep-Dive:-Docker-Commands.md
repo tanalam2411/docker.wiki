@@ -52,3 +52,4 @@ ____________________ ``` Important ``` ____________________
 - attach vs exec - https://stackoverflow.com/questions/30960686/difference-between-docker-attach-and-docker-exec
 - How to detach - https://stackoverflow.com/questions/25267372/correct-way-to-detach-from-a-container-without-stopping-it
 - run application in foreground - https://stackoverflow.com/questions/18861300/how-to-run-nginx-within-a-docker-container-without-halting
+- STOPSIGNAL - https://stackoverflow.com/questions/50898134/what-does-docker-stopsignal-do
