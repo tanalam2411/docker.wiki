@@ -21,3 +21,7 @@ $ docker container port 0931
 80/tcp -> 0.0.0.0:32769
 ```
 
+
+expose vs publish - 
+  - https://stackoverflow.com/questions/22111060/what-is-the-difference-between-expose-and-publish-in-docker
+  - https://stackoverflow.com/questions/40801772/what-is-the-difference-between-docker-compose-ports-vs-expose
