@@ -34,4 +34,10 @@ Container Network Model
       - Responsible to connect a sandbox to a network.
     - Networks - These networks are software implementation of IEEE 802.1D bridge.
 
+
+![cnm](https://github.com/tanalam2411/docker/blob/master/wiki/docker_deep_dive/docker_network_5.png)
+- Here container A has single end point and container B has 2 endpoints. (These are virtual interface)
+- Con A and con B can communicate over Network A but con B's endpoint's can't communicate with each other unless there is a layer 3 router involved. 
+- As interface behave as a real world adapter they can only be connected to a single network.
+- even though both containers are running on the host, both host and container's network are completed isolated from each other.
   
