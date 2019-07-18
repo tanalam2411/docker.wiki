@@ -40,6 +40,7 @@ $ docker network prune
 
 Connecting a network to a container
 ```bash
+
 $ docker container run -d --name network-test03 -p 8001:80 nginx 
 7acde535696b0d324e7ccaf8d236f4b3a34cd8639d79be907d2be9806263ced9
 
@@ -52,4 +53,9 @@ $ docker container inspect network-test03 | jq '.[].NetworkSettings.Networks'
 
 $ docker container inspect network-test03 | jq '.[].NetworkSettings.Networks.br01.NetworkID'
 "ae02ea36e79abc56941741ebfe028589d338e11bbc5087c592e35cc8f1fd980d"
+```
+
+Disconnecting from a network
+```bash
+$ docker network disconnect br01 network-test03
 ```
