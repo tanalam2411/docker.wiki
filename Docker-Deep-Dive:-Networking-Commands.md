@@ -39,6 +39,8 @@ $ docker network prune
 ```
 
 Connecting a network to a container
+
+You can use `docker network connect $network_name $container_name` multiple times to connect to multiple networks.
 ```bash
 
 $ docker container run -d --name network-test03 -p 8001:80 nginx 
