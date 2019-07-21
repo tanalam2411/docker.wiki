@@ -2,7 +2,7 @@ Docker Storage 101
 
 Categories of data storage
 
-- Non-persistent
+- Non-persistent (local storage)
   - Data that is ephemeral (lasting for a very short time or temporary)
   - Every container has it
   - Tied to the lifecycle of the container
