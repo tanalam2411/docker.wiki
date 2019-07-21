@@ -43,6 +43,10 @@ _____________________________________________________________
     - [Executing Container Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Container-Commands)
     - [Docker logging](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-logging)
   - Networking and Storage
-    - [Networking Overview](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Overview)
-    - [Networking Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Commands)
-    - [Network Containers](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Containers)
+    - Networking:
+      - [Networking Overview](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Overview)
+      - [Networking Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Commands)
+      - [Network Containers](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Networking-Containers)
+    - Storage:
+      - [Storage Overview](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Storage-Overview)
+      - [Volume Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Volume-Commands)
