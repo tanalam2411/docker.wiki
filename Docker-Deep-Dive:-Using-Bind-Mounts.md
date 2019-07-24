@@ -2,7 +2,7 @@ Using Bind Mounts
 
 When we use a bind mount the file or the directory that has been used on the host machine is going to be mounted into the container. 
 
-Volumes is the preferred method for maintaining persistent data, binds mount do have their use cases specifically, if you want to go in mount a single file into our container(example: configuration files).
+Volumes is the preferred method for maintaining persistent data, binds mount do have their use cases specifically, if you want to go and mount a single file into our container(example: configuration files).
 
 
 There are two ways to create a bind mount
