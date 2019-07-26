@@ -52,3 +52,6 @@ _____________________________________________________________
       - [Volume Commands](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Volume-Commands)
       - [Using Bind Mounts](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-Bind-Mounts)
       - [Using Volumes for Persistent Storage](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-Volumes-for-Persistent-Storage)
+  - Docker Images
+    - Dockerfile
+      - [Introduction to the Dockerfile](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Introduction-to-the-Dockerfile)
