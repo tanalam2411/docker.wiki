@@ -1,0 +1,7 @@
+- **From**: Initializes a new build stage and sets the base image.
+- **RUN**: Will execute any commands in a new layer.
+- **CMD**: Provides a default for an executing container. There can only be one `CMD` instruction in a Dockerfile. 
+- **LABEL**: Adds metadata to an image.
+- **EXPOSE** - Informs Docker that the container listens to the specified network ports at runtime.
+- **ENV** - Sets the environment variable <key> to the value <value>.
+- **ADD** - Copies new files, directories or remote file URLs from <src> and adds them to the filesystem of the image at the path <dest>.
