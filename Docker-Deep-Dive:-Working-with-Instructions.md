@@ -11,7 +11,7 @@
 - **USER** - Sets the user name(or UID) and optionally the user group(or GID) to use when running the image and for any RUN, CMD, and ENTRYPOINT instructions that follow it in the Dockerfile.
 - **WORKDIR** - Sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions that follow in the Dockerfile.
 - **ARG** - Defines a variable that users can pass at build-time to the builder with `docker build` command, using `--build-arg <varname>=<value>` flag.
-- **ONBUILD ** - Adds trigger instruction to the image that will be executed at a later time, when the image is used as the base for another build.
+- **ONBUILD** - Adds trigger instruction to the image that will be executed at a later time, when the image is used as the base for another build.
 - **HEALTHCHECK** - Tells Docker how to test a container to check that it is still working.
 - **SHELL** - Allows the default shell used for the shell form of commands to be overridden.
 
