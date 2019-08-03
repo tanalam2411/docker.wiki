@@ -55,3 +55,6 @@ _____________________________________________________________
   - Docker Images
     - Dockerfile
       - [Introduction to the Dockerfile](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Introduction-to-the-Dockerfile)
+      - [Working with Instructions](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Instructions)
+      - [Environment Variables](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Environment-Variables)
+
