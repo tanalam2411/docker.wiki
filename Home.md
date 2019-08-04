@@ -55,8 +55,9 @@ _____________________________________________________________
   - Docker Images
     - Dockerfile
       - [Introduction to the Dockerfile](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Introduction-to-the-Dockerfile)
-      - [Working with Instructions](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Instructions)
+      - [Working with Instructions](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Instructions)https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Non-privileged-User
       - [Environment Variables](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Environment-Variables)
       - [Build Arguments](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Build-Arguments)
+      - [Working with Non privileged User](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Non-privileged-User)
 
 
