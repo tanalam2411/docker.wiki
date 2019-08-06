@@ -76,3 +76,38 @@ Try to pass command to append after entrypoint.
 
 ```
 
+Trying prometheus container with appending commands to entrypoint.
+
+Default : 
+```bash
+entrypoint$ docker run -d --name prometheus_default -p 8084:9090 prom/prometheus
+
+/entrypoint$ docker container ls
+CONTAINER ID        IMAGE                         COMMAND                  CREATED              STATUS              PORTS                    NAMES
+e7b040bbb50a        prom/prometheus               "/bin/prometheus --c…"   About a minute ago   Up About a minute   0.0.0.0:8084->9090/tcp   prometheus_default
+
+/entrypoint$ docker container inspect prometheus_default | jq '.[].Args'
+[
+  "--config.file=/etc/prometheus/prometheus.yml",
+  "--storage.tsdb.path=/prometheus",
+  "--web.console.libraries=/usr/share/prometheus/console_libraries",
+  "--web.console.templates=/usr/share/prometheus/consoles"
+]
+
+
+
+/entrypoint$ docker container inspect prometheus_default | jq '.[].Config.Cmd'
+[
+  "--config.file=/etc/prometheus/prometheus.yml",
+  "--storage.tsdb.path=/prometheus",
+  "--web.console.libraries=/usr/share/prometheus/console_libraries",
+  "--web.console.templates=/usr/share/prometheus/consoles"
+]
+
+
+entrypoint$ docker container inspect prometheus_default | jq '.[].Config.Entrypoint'
+[
+  "/bin/prometheus"
+]
+
+```
