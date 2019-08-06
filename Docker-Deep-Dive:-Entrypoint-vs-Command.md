@@ -53,6 +53,26 @@ Container having CMD:
 ]
 ```
 
+Try to pass command to append after entrypoint.
+```bash
+/entrypoint$ docker container run -d --name weather-app5 -p 8083:3001 linuxacademy/weather-app:v4 echo "Hello World!!!"
 
+# Cmd is not null now
+/entrypoint$ docker container inspect weather-app5 | jq '.[].Config.Cmd'
+[
+  "echo",
+  "Hello Worlddocker container inspect nginx-volume!"
+]
 
+# `echo Hello World!!!` got appended to Args
+
+/entrypoint$ docker container inspect weather-app5 | jq '.[].Args'
+[
+  "-c",
+  "./bin/www",
+  "echo",
+  "Hello World!!!"
+]
+
+```
 
