@@ -60,4 +60,5 @@ _____________________________________________________________
       - [Build Arguments](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Build-Arguments)
       - [Working with Non privileged User](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Working-with-Non-privileged-User)
       - [Using the Volume Instruction](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-the-Volume-Instruction)
+      - [Entrypoint vs Command](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Entrypoint-vs-Command)
 
