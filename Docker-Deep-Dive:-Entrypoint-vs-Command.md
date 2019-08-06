@@ -111,3 +111,40 @@ entrypoint$ docker container inspect prometheus_default | jq '.[].Config.Entrypo
 ]
 
 ```
+
+Now updating the Command
+
+```bash
+/entrypoint$ docker volume create prometheus
+
+/entrypoint$ docker volume create prometheus_data
+
+/entrypoint$ sudo chown -R nobody:nogroup /var/lib/docker/volumes/prometheus/
+
+/entrypoint$ sudo chown -R nobody:nogroup /var/lib/docker/volumes/prometheus_data/
+
+
+/entrypoint$ docker run --name prometheus -d -p 8087:9090 \
+> -v prometheus:/etc/prometheus \
+> -v prometheus_data:/prometheus/data \
+> prom/prometheus  \
+> --config.file=/etc/prometheus/prometheus.yml  
+> --storage.tsdb.path=/prometheus/data
+
+0a13ac7bb169d5a9bbea84c488f5804878258d37684c020b9aec6da0e5938105
+
+/entrypoint$ docker inspect prometheus | jq '.[].Args'
+[
+  "--config.file=/etc/prometheus/prometheus.yml",
+  "--storage.tsdb.path=/prometheus/data"
+]
+
+
+/entrypoint$ docker inspect prometheus | jq '.[].Config.Cmd'
+[
+  "--config.file=/etc/prometheus/prometheus.yml",
+  "--storage.tsdb.path=/prometheus/data"
+]
+
+
+```
