@@ -147,4 +147,9 @@ Now updating the Command
 ]
 
 
+/entrypoint$ docker inspect prometheus | jq '.[].Config.Entrypoint'
+[
+  "/bin/prometheus"
+]
+
 ```
