@@ -62,3 +62,5 @@ _____________________________________________________________
       - [Using the Volume Instruction](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-the-Volume-Instruction)
       - [Entrypoint vs Command](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Entrypoint-vs-Command)
       - [Using .dockerignore](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-.dockerignore)
+    - Building and Distributing Images
+      - [Building Images](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Building-Images)
