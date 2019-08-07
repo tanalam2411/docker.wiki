@@ -65,3 +65,4 @@ _____________________________________________________________
     - Building and Distributing Images
       - [Building Images](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Building-Images)
       - [Using Multi-Stage Builds](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-Multi-Stage-Builds)
+      - [Tagging](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Tagging)
