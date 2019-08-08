@@ -69,4 +69,4 @@ _____________________________________________________________
       - [Distributing Images on Docker Hub](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Distributing-Images-on-Docker-Hub)
     - Managing Images
       - [Image History](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Image-History)
-      - [Saving and Loading Images](
+      - [Saving and Loading Images](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Saving-and-Loading-Images)
