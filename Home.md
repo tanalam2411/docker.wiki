@@ -67,3 +67,5 @@ _____________________________________________________________
       - [Using Multi-Stage Builds](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Using-Multi-Stage-Builds)
       - [Tagging](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Tagging)
       - [Distributing Images on Docker Hub](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Distributing-Images-on-Docker-Hub)
+    - Managing Images
+      - [Image History](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Image-History)
