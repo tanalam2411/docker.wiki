@@ -70,3 +70,7 @@ _____________________________________________________________
     - Managing Images
       - [Image History](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Image-History)
       - [Saving and Loading Images](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Saving-and-Loading-Images)
+  - Beyond the Docker Basics
+    - Container Management
+      - [Inspecting Container Processes](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Inspecting-Container-Processes)
+      - [Having Containers Start Automatically](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Having-Containers-Start-Automatically)
