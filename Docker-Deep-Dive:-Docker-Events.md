@@ -167,3 +167,13 @@ WARNING: No swap limit support
 ```
 
 
+___________________________________________________________________________________________
+
+https://docs.docker.com/engine/reference/commandline/events/
+
+
+https://docs.docker.com/develop/sdk/
+
+
+https://docs.docker.com/engine/api/v1.40/
+
