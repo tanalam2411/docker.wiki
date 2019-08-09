@@ -52,8 +52,26 @@ $ docker system events --filter type=container --since '1h'
 
 ```
 
+Filter by type as well as an event(start, stop, exec, attach etc):
+```bash
+$ docker system events --filter type=container --filter event=start --since '1h'
+2019-08-09T21:51:50.694271787+05:30 container start b259d5b331304d24171fbbb655688dd558223cb399f36c65b3b60925f0d9e3ad (image=on2411/weather-app:latest, name=weather-app, org.label-schema.version=1.5)
+```
 
+Another example with multiple events filter:
 
+```bash
+$ docker container stop b259d5b33130
+```
+
+```bash
+$ docker system events --filter type=container --filter event=attach --filter event=die --filter event=stop
+
+2019-08-09T23:58:35.841091758+05:30 container die b259d5b331304d24171fbbb655688dd558223cb399f36c65b3b60925f0d9e3ad (exitCode=137, image=on2411/weather-app:latest, name=weather-app, org.label-schema.version=1.5)
+
+2019-08-09T23:58:37.323518020+05:30 container stop b259d5b331304d24171fbbb655688dd558223cb399f36c65b3b60925f0d9e3ad (image=on2411/weather-app:latest, name=weather-app, org.label-schema.version=1.5)
+
+```
 
 
 
