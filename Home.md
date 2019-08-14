@@ -76,4 +76,5 @@ _____________________________________________________________
       - [Having Containers Start Automatically](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Having-Containers-Start-Automatically)
       - [Docker Events](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Docker-Events)
       - [Managing Stopped Container](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Managing-Stopped-Container)
+      - [Managing Docker with Portainer]
       - [Updating Containers with Watchtower](https://github.com/tanalam2411/docker/wiki/Docker-Deep-Dive:-Updating-Containers-with-Watchtower)
